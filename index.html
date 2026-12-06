@@ -4,53 +4,50 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>阿雪｜雪寶學院</title>
-<meta name="description" content="阿雪的雪寶家族：App、課程、一對一協助，一頁全部找得到。">
+<meta name="description" content="阿雪的雪寶家族：課程、App、上課實況，一頁全部找得到。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
 <style>
 /* VOICE: warm, friendly, beginner-safe — a snow-day welcome, not a sales pitch
-   IDEA: a winter postcard stack — snowy header, then cards sized by importance
-   PICTURE: drawn snow hill with a little snowman and falling flakes behind the 雪 badge
-   COLOUR and TYPE: ice blue #1f7fd1 dominant, snow white, warm red accent for the live course; Noto Sans TC
-   LAYOUT: one 480px column; big buttons first, medium links, small folded extras */
-:root{color-scheme:light dark;--bg:light-dark(#eaf4fc,#0c1a2b);--card:light-dark(#ffffff,#13263c);--ink:light-dark(#12304d,#e6f1fb);--mute:light-dark(#5a7590,#9db5cc);--ice:light-dark(#1f7fd1,#5fb0f0);--ice2:light-dark(#d6ebfb,#1a3554);--red:light-dark(#e0453a,#ff6b5e);--line:light-dark(#d4e4f2,#22405f);--green:#06c755}
+   IDEA: a winter postcard stack — snowy header, then cards in the order a new fan needs them
+   PICTURE: drawn snow hill with a little snowman; real photos of 阿雪 carry the trust
+   COLOUR and TYPE: ice blue #1f7fd1 dominant, snow white, YouTube red and IG gradient only on their own cards; Noto Sans TC
+   LAYOUT: one 480px column; about → IG → courses → YouTube → App → photos → members → LINE help */
+:root{color-scheme:light dark;--bg:light-dark(#eaf4fc,#0c1a2b);--card:light-dark(#ffffff,#13263c);--ink:light-dark(#12304d,#e6f1fb);--mute:light-dark(#5a7590,#9db5cc);--ice:light-dark(#1f7fd1,#5fb0f0);--ice2:light-dark(#d6ebfb,#1a3554);--line:light-dark(#d4e4f2,#22405f);--green:#06c755;--yt:#ff0033;--ig:linear-gradient(45deg,#f9a03f,#e1306c 50%,#833ab4)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
 a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
 .wrap{max-width:480px;margin:0 auto;padding:0 16px 40px}
+.sec{font-size:13px;color:var(--mute);margin:24px 4px 8px;font-weight:500}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{position:relative;height:210px;overflow:hidden;background:linear-gradient(180deg,light-dark(#9fd0f5,#0f2846) 0%,light-dark(#d8eefc,#183a5e) 100%)}
+.hero{position:relative;height:190px;overflow:hidden;background:linear-gradient(180deg,light-dark(#9fd0f5,#0f2846) 0%,light-dark(#d8eefc,#183a5e) 100%)}
 .hero svg{position:absolute;inset:0;width:100%;height:100%}
 .flake{animation:fall 9s linear infinite}
-@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(230px)}}
+@keyframes fall{from{transform:translateY(-20px)}to{transform:translateY(210px)}}
 .me{text-align:center;margin-top:-58px;position:relative}
 .badge{width:112px;height:112px;border-radius:50%;margin:0 auto;display:block;object-fit:cover;background:var(--ice2);border:5px solid var(--bg);box-shadow:0 8px 24px rgb(31 127 209/.3)}
 h1{font-size:28px;line-height:1.1;margin:14px 0 6px;font-weight:900}
-.bio{margin:0;color:var(--mute);font-size:15px}
 .cred{margin:0 0 6px;font-size:13.5px;font-weight:700;color:var(--ice)}
-.soc{display:flex;justify-content:center;gap:8px;margin:16px 0 22px}
-.soc a{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:12px;color:var(--mute);width:62px}
-.soc i{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line)}
-.soc a:focus-visible,.btn:focus-visible,.row:focus-visible,summary:focus-visible{outline:3px solid var(--ice);outline-offset:2px}
-.soc svg{width:22px;height:22px}
+.bio{margin:0 0 22px;color:var(--mute);font-size:15px}
 </style>
 <header class="hero" aria-hidden="true">
-  <svg viewBox="0 0 480 210" preserveAspectRatio="xMidYMax slice">
+  <svg viewBox="0 0 480 190" preserveAspectRatio="xMidYMax slice">
     <g fill="#fff" opacity=".85">
       <circle class="flake" cx="40" cy="10" r="3"/><circle class="flake" cx="120" cy="40" r="2" style="animation-delay:-3s"/>
       <circle class="flake" cx="210" cy="0" r="2.5" style="animation-delay:-6s"/><circle class="flake" cx="300" cy="30" r="3" style="animation-delay:-1.5s"/>
       <circle class="flake" cx="390" cy="5" r="2" style="animation-delay:-4.5s"/><circle class="flake" cx="450" cy="50" r="2.5" style="animation-delay:-7s"/>
       <circle class="flake" cx="170" cy="60" r="1.8" style="animation-delay:-2s"/><circle class="flake" cx="350" cy="70" r="2" style="animation-delay:-5s"/>
     </g>
-    <path d="M0 170 Q120 120 250 160 T480 140 V210 H0Z" fill="light-dark(#ffffff,#d9e9f7)" opacity=".7"/>
-    <path d="M0 190 Q160 150 300 185 T480 175 V210 H0Z" fill="#fff"/>
-    <g transform="translate(395 100)">
+    <path d="M0 150 Q120 100 250 140 T480 120 V190 H0Z" fill="#fff" opacity=".7"/>
+    <path d="M0 170 Q160 130 300 165 T480 155 V190 H0Z" fill="#fff"/>
+    <g transform="translate(395 80)">
       <ellipse cx="0" cy="78" rx="34" ry="6" fill="#bcd9f0"/>
       <circle cx="0" cy="52" r="28" fill="#fff" stroke="#cfe3f4" stroke-width="2"/>
       <circle cx="0" cy="14" r="20" fill="#fff" stroke="#cfe3f4" stroke-width="2"/>
@@ -64,55 +61,103 @@ h1{font-size:28px;line-height:1.1;margin:14px 0 6px;font-weight:900}
 </header>
 <main class="wrap">
   <section class="me">
-    <img class="badge" src="img/avatar.jpg" alt="阿雪" width="104" height="104">
+    <img class="badge" src="img/avatar.jpg" alt="阿雪" width="112" height="112">
     <h1>阿雪｜雪寶學院</h1>
     <p class="cred">證券分析師 CSIA｜前 TVBS 主播｜前萬寶週刊總編輯</p>
     <p class="bio">用白話帶你看懂台股，一起慢慢打怪的雪寶家族</p>
-    <nav class="soc" aria-label="社群">
-      <a href="https://www.instagram.com/huangcici0211"><i><svg viewBox="0 0 24 24" fill="none" stroke="#d6336c" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#d6336c"/></svg></i>阿雪 IG</a>
-      <a href="https://www.instagram.com/snowday555"><i><svg viewBox="0 0 24 24" fill="none" stroke="#1f7fd1" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#1f7fd1"/></svg></i>學院 IG</a>
-      <a href="https://youtube.com/channel/UCOuqqR_5PD6Hh1IUSXvIdjQ"><i><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="#ff0000"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg></i>YouTube</a>
-      <a href="https://lin.ee/72pspcN"><i><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="6" fill="#06c755"/><path d="M12 6c-3.9 0-7 2.4-7 5.4 0 2.7 2.4 4.9 5.7 5.3l-.4 1.8c0 .3.2.4.5.3l3.4-2.3c2.8-.7 4.8-2.7 4.8-5.1C19 8.4 15.9 6 12 6z" fill="#fff"/></svg></i>LINE</a>
-    </nav>
   </section>
 
+
 <style>
-.btn{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;margin-bottom:12px;min-height:64px;font-weight:700;font-size:17px;transition:transform .15s}
-.btn:active{transform:scale(.98)}
-.btn small{display:block;font-weight:400;font-size:13.5px;opacity:.85;margin-top:2px}
-.btn .t{flex:1}
-.btn .go{font-size:22px;opacity:.8}
-.b-line{background:var(--green);color:#fff;box-shadow:0 6px 18px rgb(6 199 85/.28)}
-.b-hot{background:var(--card);border:2px solid var(--red);position:relative}
-.date{flex:none;width:54px;height:54px;border-radius:14px;background:var(--red);color:#fff;display:grid;place-items:center;line-height:1;text-align:center;font-weight:900;font-size:18px}
-.date span{display:block;font-size:11px;font-weight:500;margin-top:3px}
-.price{color:var(--red);white-space:nowrap}
-.price s{color:var(--mute);font-weight:400;font-size:13px;margin-left:4px}
-.ico{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgb(255 255 255/.22)}
-.ico svg{width:24px;height:24px}
+.igs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ig{background:var(--card);border-radius:20px;padding:2px;background-image:var(--ig);display:block}
+.ig>div{background:var(--card);border-radius:18px;padding:14px 10px 12px;text-align:center;height:100%}
+.ig .av{width:62px;height:62px;border-radius:50%;margin:0 auto 8px;padding:3px;background:var(--ig)}
+.ig .av img,.ig .av b{width:100%;height:100%;border-radius:50%;display:grid;place-items:center;object-fit:cover;border:2px solid var(--card);background:var(--ice);color:#fff;font-size:24px;font-weight:900}
+.ig .h{font-weight:700;font-size:14px;overflow-wrap:anywhere;line-height:1.3}
+.ig .n{font-size:12.5px;color:var(--mute);margin:2px 0 10px}
+.ig .f{display:block;background:#0095f6;color:#fff;border-radius:9px;padding:7px 0;font-size:14px;font-weight:700}
+.ig .lg{display:flex;align-items:center;justify-content:center;gap:5px;font-size:12px;color:var(--mute);margin-bottom:10px}
+.ig .lg svg{width:14px;height:14px}
+.th{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin-top:10px;min-height:60px;font-weight:700}
+.th .lo{flex:none;width:40px;height:40px;border-radius:11px;background:light-dark(#000,#fff);color:light-dark(#fff,#000);display:grid;place-items:center;font-size:24px;font-weight:700;line-height:1}
+.th .t{flex:1}.th small{display:block;color:var(--mute);font-weight:400;font-size:13.5px}
+.th .f{flex:none;border:1px solid var(--line);border-radius:9px;padding:5px 12px;font-size:14px}
 </style>
-  <a class="btn b-line" href="https://lin.ee/72pspcN">
-    <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 3C6.5 3 2 6.6 2 11c0 4 3.4 7.3 8.1 7.9l-.6 2.6c-.1.4.3.6.7.4l4.8-3.2C19.1 17.6 22 14.6 22 11c0-4.4-4.5-8-10-8z"/></svg></span>
-    <span class="t">有問題？一對一協助<small>加 LINE 直接問，App、課程都可以問</small></span>
-    <span class="go">›</span>
+  <p class="sec">追蹤我們</p>
+  <div class="igs">
+    <a class="ig" href="https://www.instagram.com/huangcici0211"><div>
+      <span class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</span>
+      <div class="av"><img src="img/avatar.jpg" alt=""></div>
+      <div class="h">@huangcici0211</div>
+      <div class="n">阿雪</div>
+      <span class="f">追蹤</span>
+    </div></a>
+    <a class="ig" href="https://www.instagram.com/snowday555"><div>
+      <span class="lg"><svg viewBox="0 0 24 24" fill="none" stroke="#e1306c" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Instagram</span>
+      <div class="av"><b>雪</b></div>
+      <div class="h">@snowday555</div>
+      <div class="n">雪寶學院</div>
+      <span class="f">追蹤</span>
+    </div></a>
+  </div>
+  <a class="th" href="https://www.threads.com/@huangcici0211">
+    <span class="lo">@</span>
+    <span class="t">阿雪的 Threads<small>@huangcici0211</small></span>
+    <span class="f">追蹤</span>
   </a>
 
 <style>
-.app{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 18px 14px;margin:20px 0 12px}
+.row{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;min-height:60px;font-weight:700}
+.row .t{flex:1}.row small{display:block;color:var(--mute);font-weight:400;font-size:13.5px}
+.row svg{flex:none;width:24px;height:24px;color:var(--ice)}
+.row .go{color:var(--mute);font-size:20px}
+.yt{border-left:4px solid var(--yt)}
+.yt .pl{flex:none;width:40px;height:28px;border-radius:8px;background:var(--yt);display:grid;place-items:center}
+.yt .pl svg{width:14px;height:14px;color:#fff}
+</style>
+  <p class="sec">學習資源</p>
+  <a class="row" href="https://snowfamily.kaik.io/">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>
+    <span class="t">雪寶學院課程<small>技術分析、籌碼、權證，線上線下都有</small></span><span class="go">›</span>
+  </a>
+  <a class="row yt" href="https://youtube.com/channel/UCOuqqR_5PD6Hh1IUSXvIdjQ">
+    <span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l14 8-14 8z"/></svg></span>
+    <span class="t">阿雪的 YouTube<small>免費看盤與 App 教學</small></span><span class="go">›</span>
+  </a>
+
+<style>
+.app{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 18px 14px;margin:24px 0 12px}
 .app h2{font-size:21px;margin:0 0 4px;font-weight:900;display:flex;align-items:center;gap:8px}
 .app p{margin:0 0 14px;color:var(--mute);font-size:14.5px}
 .chips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}
 .chips div{background:var(--ice2);border-radius:12px;padding:10px 12px;font-size:14.5px;font-weight:500;line-height:1.35}
 .chips b{display:block;color:var(--ice);font-size:12.5px;font-weight:700}
+.btn{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;min-height:60px;font-weight:700;font-size:17px;transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn small{display:block;font-weight:400;font-size:13.5px;opacity:.88;margin-top:2px}
+.btn .t{flex:1}.btn .go{font-size:22px;opacity:.8}
 .b-app{background:var(--ice);color:#fff;margin-bottom:6px;box-shadow:0 6px 18px rgb(31 127 209/.28)}
-.gift{font-size:13.5px;color:var(--mute);text-align:center;margin:0 0 10px}
-.mini{display:flex;border-top:1px solid var(--line);margin:0 -18px;padding:0}
+.gift{display:flex;align-items:center;gap:10px;background:light-dark(#e6f9ee,#0f3322);border:1.5px solid var(--green);border-radius:14px;padding:10px 12px;margin:10px 0 14px;font-size:15px;font-weight:700;color:light-dark(#047a35,#5fe39a)}
+.gift svg{flex:none;width:28px;height:28px}
+.gift small{display:block;font-size:12.5px;font-weight:400;color:var(--mute)}
+.plat{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
+.plat span{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13.5px;font-weight:500}
+.plat svg{width:16px;height:16px;color:var(--ice)}
+.plat .new{border-color:var(--ice);background:var(--ice2);font-weight:700}
+.plat em{font-style:normal;font-size:10.5px;font-weight:700;color:#fff;background:#e0453a;border-radius:4px;padding:0 4px}
+.mini{display:flex;border-top:1px solid var(--line);margin:0 -18px}
 .mini a{flex:1;text-align:center;padding:13px 6px 4px;font-size:14.5px;color:var(--ice);font-weight:500;min-height:44px}
 .mini a+a{border-left:1px solid var(--line)}
 </style>
   <section class="app" aria-labelledby="apph">
     <h2 id="apph"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/></svg>雪寶家族 App</h2>
     <p>阿雪創的選股工具，阿雪的觀察視角帶你早一步看到題材</p>
+    <div class="plat">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>手機 App</span>
+      <span class="new"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>電腦版 <em>NEW</em></span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/></svg>平板</span>
+    </div>
     <div class="chips">
       <div><b>策略 1</b>雪寶量化</div>
       <div><b>策略 2</b>業績高成長</div>
@@ -120,9 +165,9 @@ h1{font-size:28px;line-height:1.1;margin:14px 0 6px;font-weight:900}
       <div><b>策略 4</b>高息 ETF 豆腐</div>
     </div>
     <a class="btn b-app" href="https://glx.tw/57Xuxg">
-      <span class="t">訂閱雪寶 App<small>季／半年／年方案</small></span><span class="go">›</span>
+      <span class="t">訂閱雪寶 App<small>手機季／半年／年方案，電腦版方案也在這裡</small></span><span class="go">›</span>
     </a>
-    <p class="gift">年方案加贈 LINE 交流群</p>
+    <div class="gift"><svg viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="6" fill="#06c755"/><path d="M12 5.5c-4 0-7.2 2.5-7.2 5.6 0 2.8 2.5 5.1 5.9 5.5l-.4 1.9c-.1.3.2.5.5.3l3.5-2.4c2.9-.7 5-2.8 5-5.3 0-3.1-3.2-5.6-7.3-5.6z" fill="#fff"/></svg><span>年方案加贈 LINE 交流群<small>跟雪寶們一起討論、一起打怪</small></span></div>
     <nav class="mini">
       <a href="https://yagracewei.github.io/snowfamily">簡易介紹</a>
       <a href="https://www.youtube.com/live/2p51tr7l5cA">完整介紹（直播）</a>
@@ -130,71 +175,40 @@ h1{font-size:28px;line-height:1.1;margin:14px 0 6px;font-weight:900}
   </section>
 
 <style>
-.row{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;min-height:56px;font-weight:500}
-.row .t{flex:1}.row small{display:block;color:var(--mute);font-weight:400;font-size:13.5px}
-.row svg{flex:none;width:22px;height:22px;color:var(--ice)}
-details.row{display:block;padding:0}
-summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;min-height:56px;border-radius:16px}
-summary::-webkit-details-marker{display:none}
-summary .arr{transition:transform .2s;color:var(--mute)}
-details[open] summary .arr{transform:rotate(90deg)}
-.fold{padding:0 16px 16px;font-size:14.5px;color:var(--mute)}
-.fold ol{margin:8px 0 14px;padding-left:22px;color:var(--ink)}
-.fold li{margin:4px 0}
-.fold .btn{font-size:15.5px;min-height:50px;padding:12px 16px;margin:0}
-.sec{font-size:13px;color:var(--mute);margin:22px 4px 8px;font-weight:500}
-</style>
-<style>
-.about{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin:0 0 12px}
-.about h2{font-size:18px;margin:0 0 12px;font-weight:900}
-.lic{display:flex;align-items:center;gap:10px;background:var(--ice2);border-radius:12px;padding:10px 12px;margin-bottom:12px;font-weight:700}
-.lic span{font-size:12px;font-weight:700;color:#fff;background:var(--ice);border-radius:6px;padding:2px 7px;flex:none}
-.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line)}
-.tl li{position:relative;padding:5px 0 5px 4px;font-size:15px}
-.tl li::before{content:"";position:absolute;left:-20px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--card);border:2px solid var(--ice)}
-.tl small{color:var(--mute);font-size:13px;margin-left:6px}
-</style>
-  <section class="about" aria-labelledby="abh">
-    <h2 id="abh">關於阿雪</h2>
-    <div class="lic"><span>證照</span>證券分析師 CSIA</div>
-    <ul class="tl">
-      <li>台灣時報<small>國防外交記者</small></li>
-      <li>自立晚報<small>證券記者</small></li>
-      <li>TVBS<small>主播</small></li>
-      <li>萬寶週刊<small>總編輯</small></li>
-      <li>年代集團<small>財經主持人</small></li>
-      <li>錢潮週刊<small>創辦人兼總編輯</small></li>
-      <li>兩岸童裝電商<small>創業老闆</small></li>
-    </ul>
-  </section>
-
-  <a class="row" href="https://snowfamily.kaik.io/">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>
-    <span class="t">雪寶學院全部課程<small>技術分析、籌碼、權證，線上線下都有</small></span><span style="color:var(--mute)">›</span>
-  </a>
-  <a class="row" href="https://youtube.com/channel/UCOuqqR_5PD6Hh1IUSXvIdjQ">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>
-    <span class="t">阿雪的 YouTube<small>免費看盤與 App 教學</small></span><span style="color:var(--mute)">›</span>
-  </a>
-
-<style>
 .gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 6px;scrollbar-width:none}
 .gal::-webkit-scrollbar{display:none}
 .gal figure{flex:0 0 78%;margin:0;scroll-snap-align:center;border-radius:16px;overflow:hidden;background:var(--ice2);aspect-ratio:4/3}
 .gal img{width:100%;height:100%;object-fit:cover;display:block}
 .gal .tall img{object-position:center 30%}
+.grp{margin:0 0 10px;border-radius:16px;overflow:hidden;background:var(--ice2)}
+.grp img{display:block;width:100%;aspect-ratio:1200/513;object-fit:cover}
 </style>
-  <p class="sec">上課實況 ⟶ 左右滑</p>
+  <p class="sec">雪寶活動照片</p>
+  <figure class="grp"><img src="img/group.jpg" alt="雪寶們實體課大合照" loading="lazy"></figure>
   <div class="gal" aria-label="上課照片">
     <figure class="tall"><img src="img/class3.jpg" alt="阿雪在台上講課" loading="lazy"></figure>
     <figure><img src="img/class2.jpg" alt="實體課學員" loading="lazy"></figure>
     <figure class="tall"><img src="img/class1.jpg" alt="雪寶家族產業研討會場" loading="lazy"></figure>
   </div>
 
+<style>
+details.row{display:block;padding:0;font-weight:700}
+summary{list-style:none;display:flex;align-items:center;gap:12px;padding:14px 16px;cursor:pointer;min-height:60px;border-radius:16px}
+summary::-webkit-details-marker{display:none}
+summary .arr{transition:transform .2s;color:var(--mute)}
+details[open] summary .arr{transform:rotate(90deg)}
+.fold{padding:0 16px 16px;font-size:14.5px;color:var(--mute);font-weight:400}
+.fold ol{margin:8px 0 14px;padding-left:22px;color:var(--ink)}
+.fold li{margin:4px 0}
+.b-line{background:var(--green);color:#fff;box-shadow:0 6px 18px rgb(6 199 85/.28)}
+.fold .btn{font-size:15.5px;min-height:50px;padding:12px 16px}
+.ico{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgb(255 255 255/.22)}
+.ico svg{width:24px;height:24px}
+</style>
   <p class="sec">會員專區</p>
   <details class="row">
     <summary>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px;color:var(--green)"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14c2.7 0 4.6 1.6 5 4.5"/></svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--green)"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16.5 14c2.7 0 4.6 1.6 5 4.5"/></svg>
       <span class="t">LINE 交流群申請<small>年方案會員專屬，點開看步驟</small></span><span class="arr">›</span>
     </summary>
     <div class="fold">
@@ -209,11 +223,48 @@ details[open] summary .arr{transform:rotate(90deg)}
   </details>
   <a class="row" href="https://youtu.be/dkNtoqXlqms">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
-    <span class="t">雪寶粉絲做給我們的歌<small>唱出小雪寶們的心聲</small></span><span style="color:var(--mute)">›</span>
+    <span class="t">雪寶粉絲做給我們的歌<small>唱出小雪寶們的心聲</small></span><span class="go">›</span>
   </a>
 
 <style>
-footer{margin-top:28px;padding:16px;border-radius:16px;background:var(--ice2);font-size:13px;color:var(--mute);line-height:1.6}
+.about{background:var(--card);border:1px solid var(--line);border-radius:22px;margin:24px 0 12px;padding:16px 16px 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px}
+.about .in{grid-column:1;grid-row:1}
+.about .ph{grid-column:2;grid-row:1;width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0 14px 0 0;border:3px solid var(--ice2);background:var(--ice2)}
+.about h2{font-size:18px;margin:8px 0 10px;font-weight:900}
+.lic{display:flex;flex-wrap:wrap;align-items:center;gap:6px;background:var(--ice2);border-radius:10px;padding:7px 9px;margin-bottom:10px;font-weight:700;font-size:14px}
+.lic span{font-size:11.5px;font-weight:700;color:#fff;background:var(--ice);border-radius:5px;padding:1px 6px;flex:none}
+.tl{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:2px 0 2px 2px;font-size:13.5px;line-height:1.35;font-weight:500}
+.tl li::before{content:"";position:absolute;left:-17px;top:7px;width:8px;height:8px;border-radius:50%;background:var(--card);border:2px solid var(--ice)}
+.tl small{display:block;color:var(--mute);font-size:12px;font-weight:400}
+.tl li+li{margin-top:3px}
+</style>
+  <section class="about" aria-labelledby="abh">
+    <img class="ph" src="img/about.jpg" alt="阿雪" loading="lazy">
+    <div class="in">
+      <h2 id="abh">關於阿雪</h2>
+      <div class="lic"><span>證照</span>證券分析師 CSIA</div>
+      <ul class="tl">
+        <li>台灣時報<small>國防外交記者</small></li>
+        <li>自立晚報<small>證券記者</small></li>
+        <li>TVBS<small>主播</small></li>
+        <li>萬寶週刊<small>總編輯</small></li>
+        <li>年代集團<small>財經主持人</small></li>
+        <li>錢潮週刊<small>創辦人兼總編輯</small></li>
+        <li>兩岸童裝電商<small>創業老闆</small></li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="sec">還有問題嗎？</p>
+  <a class="btn b-line" href="https://lin.ee/72pspcN">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 3C6.5 3 2 6.6 2 11c0 4 3.4 7.3 8.1 7.9l-.6 2.6c-.1.4.3.6.7.4l4.8-3.2C19.1 17.6 22 14.6 22 11c0-4.4-4.5-8-10-8z"/></svg></span>
+    <span class="t">一對一協助<small>加 LINE 直接問，App、課程都可以問</small></span>
+    <span class="go">›</span>
+  </a>
+
+<style>
+footer{margin-top:24px;padding:16px;border-radius:16px;background:var(--ice2);font-size:13px;color:var(--mute);line-height:1.6}
 footer b{color:var(--ink)}
 </style>
   <footer>
